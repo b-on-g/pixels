@@ -1,0 +1,17 @@
+{
+	"$bog_pixels_app_Buy_title": "Купить (заглушка оплаты)",
+	"$bog_pixels_app_Cancel_title": "Отмена",
+	"$bog_pixels_app_Image_field_name": "Картинка (URL)",
+	"$bog_pixels_app_Link_field_name": "Ссылка",
+	"$bog_pixels_app_Lot_link_title": "Открыть ссылку",
+	"$bog_pixels_app_Picking_title": "Выбрать блоки",
+	"$bog_pixels_app_Stub_note_title": "Демо: настоящей оплаты нет, блоки бесплатно записываются за вашим ключом.",
+	"$bog_pixels_app_Title_field_name": "Подпись",
+	"$bog_pixels_app_Title_input_hint": "Что показать при наведении",
+	"$bog_pixels_app_Zoom_in_hint": "Крупнее",
+	"$bog_pixels_app_Zoom_out_hint": "Мельче",
+	"$bog_pixels_app_title": "Миллион пикселей",
+	"$mol_form_form_invalid": "Form is not valid",
+	"$mol_form_message_done": "Saved",
+	"$mol_form_submit_title": "Save"
+}
