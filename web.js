@@ -31937,7 +31937,9 @@ var $;
                     link: this.web(this.link()),
                     title: this.caption().trim(),
                 });
-                this.cancel();
+                this.image('');
+                this.link('');
+                this.caption('');
                 this.picking(false);
             }
             picture(uri) {
