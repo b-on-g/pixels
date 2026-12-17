@@ -1,0 +1,73 @@
+$bog_pixels_app $mol_page
+	title @ \Миллион пикселей
+	plugins /
+		<= Theme $mol_theme_auto
+	tools /
+		<= Zoom_out $mol_button_minor
+			hint @ \Мельче
+			click? <=> zoom_out? null
+			sub / \−
+		<= Zoom_label $mol_view
+			sub / <= zoom_label \
+		<= Zoom_in $mol_button_minor
+			hint @ \Крупнее
+			click? <=> zoom_in? null
+			sub / \+
+		<= Picking $mol_check_box
+			title @ \Выбрать блоки
+			checked? <=> picking? false
+	body /
+		<= Stats $mol_paragraph
+			title <= stats \
+		<= Canvas $mol_canvas
+			width <= canvas_width 0
+			height <= canvas_height 0
+			style *
+				width <= canvas_size \
+				height <= canvas_size \
+			paint <= paint null
+			event *
+				pointermove? <=> hover_event? null
+				pointerleave? <=> leave_event? null
+				click? <=> pick_event? null
+	foot <= panel /
+		<= Hint $mol_paragraph
+			title <= hint \
+		<= Lot $mol_view
+			sub /
+				<= Lot_title $mol_paragraph
+					title <= lot_title \
+				<= Lot_link $mol_link
+					uri <= lot_uri \
+					target \_blank
+					title @ \Открыть ссылку
+		<= Buy_form $mol_list
+			rows /
+				<= Buy_info $mol_paragraph
+					title <= buy_info \
+				<= Image_field $mol_form_field
+					name @ \Картинка (URL)
+					Content <= Image_input $mol_string
+						hint \https://…/logo.png
+						value? <=> image? \
+				<= Link_field $mol_form_field
+					name @ \Ссылка
+					Content <= Link_input $mol_string
+						hint \https://…
+						value? <=> link? \
+				<= Title_field $mol_form_field
+					name @ \Подпись
+					Content <= Title_input $mol_string
+						hint @ \Что показать при наведении
+						value? <=> caption? \
+				<= Buy_tools $mol_view
+					sub /
+						<= Buy $mol_button_major
+							title @ \Купить (заглушка оплаты)
+							enabled <= buy_allowed false
+							click? <=> buy? null
+						<= Cancel $mol_button_minor
+							title @ \Отмена
+							click? <=> cancel? null
+				<= Stub_note $mol_paragraph
+					title @ \Демо: настоящей оплаты нет, блоки бесплатно записываются за вашим ключом.
